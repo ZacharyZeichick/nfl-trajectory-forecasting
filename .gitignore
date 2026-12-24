@@ -12,3 +12,6 @@ test.csv
 test_input.csv
 outputs/ml_dataset_w01_w05.csv
 outputs/ml_dataset_w01_w18.csv
+
+# Training logs
+outputs/*.log
